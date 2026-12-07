@@ -124,3 +124,24 @@ controls:
           clarity on the licensing terms. The filename MAY have an extension.
           If the project has multiple repositories, ensure that each repository
           includes the license file.
+
+  - id: OSPS-LE-04
+    title: |
+      Publish a Dependency License Remediation Policy
+    objective: |
+      Identify and address license issues in the project's imported code,
+      reducing the risk of distributing software under terms that conflict
+      with the project's own license.
+    group: LE
+    assessment-requirements:
+      - id: OSPS-LE-04.01
+        text: |
+          The project documentation MUST define a remediation threshold
+          for SCA findings related to licenses.
+        applicability:
+          - maturity-3
+        recommendation: |
+          Document a policy in the project that defines a threshold for
+          remediation of SCA findings related to licenses. Include the
+          process for identifying, prioritizing, and remediating these
+          findings.
