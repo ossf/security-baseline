@@ -71,7 +71,7 @@ jobs:
 
       - name: Install grcli
         run: |
-          oras pull ghcr.io/gemaraproj/grcli@sha256:9e668b4a5a6bc93c48190f2495911e20276bbc3dff9d9e0b0de35a859b69ca5f --platform linux/amd64
+          oras pull ghcr.io/gemaraproj/grcli@sha256:5a60fd976ab3be38768830b69a883c66fd58a091cf464917f801fcd63c633ee1 --platform linux/amd64 # v0.2.0
           sudo install grcli /usr/local/bin/grcli
 
       # One grcli invocation per artifact: positional args to `publish` describe
