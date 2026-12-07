@@ -129,6 +129,10 @@ func TestGenerateReverseCrosswalk_PageFormat(t *testing.T) {
 
 	result := out.String()
 
+	if !strings.Contains(result, "# External Framework Crosswalk\n\nVersion: 2026.08.26\n") {
+		t.Error("missing release version header")
+	}
+
 	// One section per framework, titled from the doc's own MappingReference
 	// when it has one, and the bare reference id otherwise.
 	if !strings.Contains(result, "## NIST Special Publication 800-53") {
@@ -157,6 +161,9 @@ func TestGenerateReverseCrosswalk_PageFormat(t *testing.T) {
 	}
 	if !strings.Contains(unpinned.String(), "(https://grc.store/openssf/osps-baseline-to-nist)") {
 		t.Error("missing unpinned grc.store mapping document link")
+	}
+	if !strings.Contains(unpinned.String(), "Version: devel\n") {
+		t.Error("missing devel version header on unreleased crosswalk")
 	}
 }
 

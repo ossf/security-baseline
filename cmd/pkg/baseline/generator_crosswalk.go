@@ -73,6 +73,8 @@ func (g *Generator) ExportReverseCrosswalk(b *types.Baseline, w io.Writer) error
 ---
 # External Framework Crosswalk
 
+Version: ` + g.ReleaseVersion() + `
+
 This crosswalk inverts the OSPS Baseline mapping documents: for each external
 framework requirement, it lists the Baseline controls that the maintainers
 believe relate to it. These are reference relationships, not functional
