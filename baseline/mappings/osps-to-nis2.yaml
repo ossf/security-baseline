@@ -87,7 +87,7 @@ mappings:
       - entry-id: Art. 21(2)(d)
     remarks: |
       Standardized dependency tooling helps a project manage the software
-      it depends on. It does not show that an organisation has assessed the
+      it depends on. It does not show that an organization has assessed the
       security practices of its direct suppliers, so this mapping is not
       evidence of supplier due diligence under Art. 21(2)(d).
   - id: M-OSPS-BR-06-NIS2
