@@ -102,6 +102,18 @@ mappings:
       - entry-id: '2.1'
       - entry-id: '2.2'
       - entry-id: '2.3'
+  - id: M-OSPS-BR-06-CRA
+    source: OSPS-BR-06
+    relationship: relates-to
+    targets:
+      - entry-id: 1.2f
+      - entry-id: '2.7'
+  - id: M-OSPS-BR-07-CRA
+    source: OSPS-BR-07
+    relationship: relates-to
+    targets:
+      - entry-id: 1.2d
+      - entry-id: 1.2e
   - id: M-OSPS-DO-01-CRA
     source: OSPS-DO-01
     relationship: relates-to
@@ -210,6 +222,12 @@ mappings:
     source: OSPS-QA-06
     relationship: relates-to
     targets:
+      - entry-id: '2.3'
+  - id: M-OSPS-QA-07-CRA
+    source: OSPS-QA-07
+    relationship: relates-to
+    targets:
+      - entry-id: 1.2f
       - entry-id: '2.3'
   - id: M-OSPS-SA-01-CRA
     source: OSPS-SA-01
